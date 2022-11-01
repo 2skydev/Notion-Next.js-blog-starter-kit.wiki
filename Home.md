@@ -1,7 +1,7 @@
 안녕하세요 :)
 
 해당 페이지에서는 Next.js + Notion Blog Starter Kit가 어떤식으로 작동되는지 설명합니다.<br/>
-바로 시작하시려면 다음 링크로 이동해주세요. [시작하기](https://github.com/2skydev/blog/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
+바로 시작하시려면 다음 링크로 이동해주세요. [>>>> 시작하기 <<<<](https://github.com/2skydev/blog/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
 
 ## 🔎 자세한 동작 방식을 알고 싶어요
 기본적인 동작은 next.js의 `ISR` 방식으로 페이지가 생성됩니다.<br/>
