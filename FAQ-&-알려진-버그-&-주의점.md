@@ -1,4 +1,4 @@
-# 주의점
+## 주의점
 
 ### OG Image (social-image) 이미지 용량 문제
 현재 og image는 `edge functions`으로 실행됩니다.<br/>
